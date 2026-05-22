@@ -1,0 +1,146 @@
+/* ===== LMS Sidebar ===== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:#f4f8ff;
+}
+
+/* Sidebar */
+
+
+#sidebar{
+
+    min-width: 25%;
+}
+.sidebar{
+  
+
+  background:linear-gradient(
+    180deg,
+    #ffffff,
+    #eef5ff
+  );
+
+  border:1px solid rgba(0,119,255,0.12);
+
+  border-radius:28px;
+
+  padding:22px;
+
+  box-shadow:
+    0 10px 40px rgba(0,119,255,0.12);
+
+  backdrop-filter:blur(10px);
+
+  transition:0.3s ease;
+
+  overflow:hidden;
+
+  cursor:grab;
+}
+
+/* Hover Effect */
+
+.sidebar:hover{
+  transform:translateY(-4px);
+
+  box-shadow:
+    0 18px 50px rgba(0,119,255,0.18);
+}
+
+/* Logo */
+
+.logo{
+  font-size:28px;
+  font-weight:700;
+
+  color:#0066ff;
+
+  margin-bottom:35px;
+
+  text-align:center;
+}
+
+/* Menu */
+
+.menu{
+  list-style:none;
+  width: 75%;
+}
+
+.menu li{
+  display:flex;
+  gap:5px;
+
+  padding:8px 10px;
+
+  margin-bottom:12px;
+
+  border-radius:16px;
+
+  color:#245;
+
+  font-size:16px;
+  font-weight:500;
+
+  transition:0.25s ease;
+
+  cursor:pointer;
+}
+
+/* Hover */
+
+.menu li:hover{
+  background:#0077ff;
+
+  color:white;
+
+  transform:translateX(6px);
+
+  box-shadow:
+    0 10px 25px rgba(0,119,255,0.25);
+}
+
+/* Active */
+
+.menu li.active{
+  background:linear-gradient(
+    135deg,
+    #0077ff,
+    #4da3ff
+  );
+
+  color:white;
+
+  box-shadow:
+    0 12px 30px rgba(0,119,255,0.25);
+}
+
+.menu li i{
+  font-style:normal;
+  font-size:20px;
+}
+
+/* Drag Handle */
+
+.drag-handle{
+  position:absolute;
+  top:10px;
+  right:14px;
+
+  width:30px;
+  height:6px;
+
+  border-radius:20px;
+
+  background:#bdd8ff;
+}
